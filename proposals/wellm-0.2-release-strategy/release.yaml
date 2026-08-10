@@ -1,0 +1,54 @@
+schema: wellmanifest.release-plan/v1
+status: draft
+product: wellm
+target_version: 0.2.0
+required_scope:
+  - python-cli-and-library
+  - json-yaml-toml-typed-formats
+  - json-schema-validation-and-diagnostics
+  - deterministic-conversion-and-source-maps
+  - http-api
+  - javascript-client
+  - envelope-uri-process-and-receipt
+  - end-to-end-demo
+  - migration-from-0.1
+experimental_by_default:
+  - mqtt
+  - grpc
+  - rust-cli
+  - wasm
+  - pyo3
+  - napi
+  - iot-compose
+  - llm-benchmark
+  - plesk-publication
+gates:
+  - id: python
+    required: true
+  - id: javascript
+    required: true
+  - id: contracts
+    required: true
+  - id: http-e2e
+    required: true
+  - id: docker
+    required: true
+  - id: security
+    required: true
+  - id: compatibility
+    required: true
+  - id: artifacts-and-sbom
+    required: true
+  - id: documentation-smoke
+    required: true
+  - id: governance-and-exact-head-approval
+    required: true
+fail_closed_conditions:
+  - required-check-not-run
+  - artifact-does-not-match-tag
+  - unresolved-security-finding
+  - public-scope-documentation-mismatch
+open_decisions:
+  - supported-formats-transports-and-bindings
+  - minimum-toolchain-versions
+  - release-approval-authority

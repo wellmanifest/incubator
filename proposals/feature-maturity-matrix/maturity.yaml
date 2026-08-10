@@ -1,0 +1,38 @@
+schema: wellmanifest.feature-maturity/v1
+status: draft
+as_of: "2026-08-10"
+levels:
+  idea:
+    requires: [problem-statement]
+  prototype:
+    requires: [repeatable-local-example]
+  tested:
+    requires: [automated-tests]
+  release-candidate:
+    requires: [version, package, automated-tests, documented-limitations]
+  production-ready:
+    requires: [deployment-evidence, maintenance-owner, security-review, support-policy]
+features:
+  - repository: wellm
+    id: python-cli-conversion
+    level: release-candidate
+    evidence: [TEST-REPORT.md, RELEASE-NOTES.md]
+  - repository: wellm
+    id: rust-wasm-bindings
+    level: prototype
+    limitation: toolchain checks not run in the inspected release report
+  - repository: new-project
+    id: governance-gate
+    level: tested
+    evidence: [tests, versioned-schemas]
+  - repository: dsl
+    id: conformance-standard
+    level: tested
+    evidence: [published-standard, deterministic-validator]
+  - repository: webpage.yaml
+    id: webpage-conversion
+    level: prototype
+    limitation: no conventional automated test suite found
+open_decisions:
+  - production-readiness-authority
+  - evidence-expiration-policy

@@ -1,0 +1,41 @@
+schema: wellmanifest.organization-glossary/v1
+status: draft
+normative_language: unresolved
+terms:
+  - id: manifest
+    owner_repository: unresolved
+    summary: Declarative description of configuration, intent or a resource.
+  - id: document
+    owner_repository: wellm
+    summary: Common data model produced after parsing a supported representation.
+  - id: ir
+    owner_repository: wellm
+    summary: Intermediate representation preserving declarations, types and source metadata.
+  - id: envelope
+    owner_repository: wellm
+    summary: Protocol wrapper carrying payload, identity, correlation and execution metadata.
+  - id: dsl
+    owner_repository: dsl
+    summary: Domain-specific language governed by an explicit conformance contract.
+  - id: profile
+    owner_repository: dsl
+    summary: Versioned rules for a domain or representation.
+  - id: uri-process
+    owner_repository: wellm
+    summary: Concrete executable operation address.
+  - id: intent
+    owner_repository: new-project
+    summary: Machine-readable approved scope of a change or action.
+  - id: evidence
+    owner_repository: new-project
+    summary: Verifiable proof bound to a revision, result or decision.
+  - id: receipt
+    owner_repository: wellm
+    summary: Structured record of a controlled execution result.
+  - id: governance-gate
+    owner_repository: new-project
+    summary: Deterministic scope, state and evidence validation.
+open_decisions:
+  - normative-language
+  - canonical-location
+  - cross-repository-term-owners

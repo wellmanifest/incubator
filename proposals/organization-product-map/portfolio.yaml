@@ -1,0 +1,111 @@
+schema: wellmanifest.organization-portfolio/v1
+status: draft
+as_of: "2026-08-10"
+organization: wellmanifest
+purpose: >-
+  Ekosystem walidowalnych manifestów i języków domenowych do kontrolowanej
+  współpracy aplikacji, urządzeń, ludzi i agentów AI.
+
+maturity_levels:
+  - id: idea
+    description: Koncepcja bez sprawdzalnej implementacji.
+  - id: prototype
+    description: Ograniczony działający przykład lub proof of concept.
+  - id: tested
+    description: Kluczowe zachowanie posiada automatyczne testy.
+  - id: release-candidate
+    description: Kandydat do wydania z wersjonowaniem i opisanymi ograniczeniami.
+  - id: production-ready
+    description: Potwierdzone wdrożenia, utrzymanie i określone wsparcie.
+  - id: supporting
+    description: Repozytorium pomocnicze, nieoceniane jak produkt.
+
+repositories:
+  - name: wellm
+    role: product-runtime
+    maturity: release-candidate
+    observed_version: 0.2.0rc4
+    audiences:
+      - application-developers
+      - platform-engineering
+      - iot
+      - dsl-authors
+    responsibilities:
+      - multi-format documents and intermediate representation
+      - validation and diagnostics
+      - protocol transports
+      - controlled URI Process execution
+    depends_on:
+      - new-project
+      - dsl
+
+  - name: new-project
+    role: governance-standard
+    maturity: tested
+    observed_version: 0.14.1
+    audiences:
+      - maintainers
+      - security-teams
+      - ai-assisted-development-teams
+    responsibilities:
+      - ticket and intent contracts
+      - deterministic governance validation
+      - approval and publication boundaries
+    depends_on: []
+
+  - name: dsl
+    role: dsl-standard
+    maturity: tested
+    observed_version: 0.1.0-dev
+    audiences:
+      - dsl-authors
+      - tool-builders
+    responsibilities:
+      - shared DSL kernel
+      - conformance contracts
+      - domain profile guidance
+    depends_on:
+      - new-project
+
+  - name: webpage.yaml
+    role: experimental-web-generator
+    maturity: prototype
+    observed_version: 2.0.0
+    audiences:
+      - web-developers
+      - low-code-experimenters
+    responsibilities:
+      - YAML webpage manifests
+      - format converters
+      - template experiments
+    depends_on: []
+    decision_required: develop-migrate-or-archive
+
+  - name: logo
+    role: brand-assets
+    maturity: supporting
+    audiences:
+      - organization-projects
+    responsibilities:
+      - visual identity assets
+    depends_on: []
+
+  - name: incubator
+    role: project-incubator
+    maturity: idea
+    audiences:
+      - contributors
+      - decision-makers
+    responsibilities:
+      - unapproved proposals
+      - isolated experiments
+      - repository candidates
+    depends_on:
+      - new-project
+
+open_decisions:
+  - canonical-main-product
+  - webpage-yaml-future
+  - public-or-private-incubator
+  - repository-ownership
+  - canonical-portfolio-location

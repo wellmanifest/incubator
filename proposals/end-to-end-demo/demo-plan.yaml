@@ -1,0 +1,23 @@
+schema: wellmanifest.incubator/demo-plan/v1
+status: draft
+name: wellm-end-to-end-demo
+target_duration_minutes: 10
+external_services: 0
+secrets_required: false
+steps:
+  - id: start-runtime
+    result: local Wellm HTTP service is healthy
+  - id: validate-manifest
+    result: temperature operation is schema-valid
+  - id: execute-allowed
+    result: simulator returns value, correlation id and receipt
+  - id: reject-forbidden
+    result: unauthorized URI is rejected without side effects
+evidence:
+  - automated-test
+  - captured-diagnostics
+  - repeatable-run-instructions
+open_decisions:
+  - primary-use-case
+  - target-repository
+  - officially-demonstrated-transports

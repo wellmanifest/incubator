@@ -1,0 +1,34 @@
+schema: wellmanifest.documentation-audiences/v1
+status: draft
+paths:
+  - id: product-evaluator
+    goal: understand-the-product
+    entry_repository: wellm
+    outcome: first-convert-and-validate
+  - id: integration-developer
+    goal: integrate-an-application
+    entry_repository: wellm
+    outcome: request-with-correlation-and-diagnostics
+  - id: iot-operator
+    goal: connect-a-device
+    entry_repository: wellm
+    outcome: controlled-config-and-telemetry-flow
+  - id: dsl-author
+    goal: create-a-governed-dsl
+    entry_repository: dsl
+    outcome: versioned-conformance-manifest
+  - id: ai-maintainer
+    goal: govern-ai-assisted-changes
+    entry_repository: new-project
+    outcome: scoped-ticket-and-governance-gate
+  - id: project-proposer
+    goal: propose-a-new-project
+    entry_repository: incubator
+    outcome: reviewable-proposal-without-production-authority
+quality_gate:
+  clean_environment_execution: required
+  maximum_initial_steps: 4
+open_decisions:
+  - supported-audiences
+  - normative-documentation-language
+  - documentation-test-owner

@@ -1,0 +1,36 @@
+schema: wellmanifest.organization-contract-registry/v1
+status: draft
+contracts:
+  - id: governance-intent
+    owner: new-project
+    consumers: [adopting-repositories]
+    compatibility: schema-major-with-migration
+  - id: governance-approval-evidence
+    owner: new-project
+    consumers: [protected-workflows, governance-validator]
+    compatibility: fail-closed
+  - id: governance-adoption-lock
+    owner: new-project
+    consumers: [adopting-repositories]
+    compatibility: immutable-revision-and-hash
+  - id: dsl-conformance-manifest
+    owner: dsl
+    consumers: [governed-dsls, wellm]
+    compatibility: versioned-profile
+  - id: wellm-document-ir
+    owner: wellm
+    consumers: [cli, api, sdks, adapters]
+    compatibility: backward-compatible-minor
+  - id: wellm-envelope-receipt
+    owner: wellm
+    consumers: [transports, runtimes]
+    compatibility: protocol-major
+rules:
+  - one-owner-per-contract
+  - source-version-and-hash-required-for-copies
+  - breaking-change-requires-migration
+  - llm-output-does-not-grant-authority
+open_decisions:
+  - public-api-contract-list
+  - governance-consumption-boundary
+  - dsl-profile-version-policy

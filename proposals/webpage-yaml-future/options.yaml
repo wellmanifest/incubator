@@ -1,0 +1,19 @@
+schema: wellmanifest.incubator/decision-options/v1
+status: proposed
+decision: webpage-yaml-future
+options:
+  - id: standalone-development
+    requires: [active-users, maintainer, test-plan, security-plan]
+  - id: selective-migration
+    requires: [unique-feature-inventory, api-compatibility-analysis, target-owner]
+  - id: historical-prototype
+    requires: [archive-notice, migration-links, preserved-history]
+recommended_preflight:
+  duration_days: 2
+  checks:
+    - install-on-supported-node
+    - run-documented-examples
+    - inventory-tests-and-apis
+    - compare-unique-features-with-wellm
+    - identify-maintainer
+selected_option: unresolved

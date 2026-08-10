@@ -1,0 +1,54 @@
+schema: wellmanifest.organization-threat-model/v1
+status: draft
+assets:
+  - manifest-and-schema-integrity
+  - execution-authority
+  - approval-evidence-and-receipts
+  - adapter-secrets
+  - runtime-availability
+  - release-artifact-integrity
+threats:
+  - id: WM-T01
+    category: malicious-input
+    control: closed-schema-and-resource-limits
+    evidence: negative-validation-test
+  - id: WM-T02
+    category: prompt-injection
+    control: externally-resolved-intent-and-allowed-paths
+    evidence: scope-escalation-test
+  - id: WM-T03
+    category: forged-approval
+    control: trusted-actor-exact-head-approval
+    evidence: approval-binding-test
+  - id: WM-T04
+    category: replay
+    control: idempotency-key-and-receipt
+    evidence: repeated-request-test
+  - id: WM-T05
+    category: adapter-privilege-escalation
+    control: server-resolved-contract-and-isolation
+    evidence: unauthorized-operation-test
+  - id: WM-T06
+    category: contract-drift
+    control: version-revision-and-hash
+    evidence: drift-detection-test
+  - id: WM-T07
+    category: supply-chain
+    control: immutable-provenance-and-protected-ci
+    evidence: publication-verification
+  - id: WM-T08
+    category: secret-disclosure
+    control: secret-scanning-and-log-redaction
+    evidence: synthetic-secret-test
+  - id: WM-T09
+    category: denial-of-service
+    control: parser-resource-limits
+    evidence: boundary-load-test
+  - id: WM-T10
+    category: ssrf
+    control: outbound-url-policy
+    evidence: private-network-rejection-test
+open_decisions:
+  - risk-acceptance-authority
+  - security-control-owners
+  - vulnerability-disclosure-process
