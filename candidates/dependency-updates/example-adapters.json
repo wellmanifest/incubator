@@ -1,0 +1,9 @@
+{
+  "schema": "wellmanifest.incubator/dependency-adapters/v0",
+  "adapters": [{
+    "id": "urn:example:adapter:python",
+    "revision": {"kind": "sha256", "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"},
+    "ecosystems": ["python"],
+    "operations": ["discover", "resolve", "prepare", "verify"]
+  }]
+}
