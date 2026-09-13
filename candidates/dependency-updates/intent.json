@@ -1,0 +1,5 @@
+{
+  "ticket": "ticket-002",
+  "allowedPaths": ["candidates/dependency-updates/**", "README.md", ".gitignore"],
+  "objective": "Experimental technology-neutral dependency update contract; no execution or production adoption."
+}
