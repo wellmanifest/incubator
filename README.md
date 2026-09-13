@@ -85,5 +85,11 @@ Szczegółowe rekomendacje dla organizacji znajdują się w
 
 ## Status
 
+### Kandydaci z wykonywalnym eksperymentem
+
+- [Dependency updates](candidates/dependency-updates/README.md) — neutralny
+  technologicznie kontrakt planu aktualizacji i walidator bez skutków ubocznych.
+  Eksperyment, nie wdrożony aktualizator ani obowiązujący standard.
+
 Repozytorium pełni funkcję organizacyjną i dokumentacyjną. Samo umieszczenie
 pomysłu w tym miejscu nie nadaje mu statusu oficjalnego projektu WellManifest.

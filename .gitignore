@@ -8,3 +8,6 @@ build/
 coverage/
 *.log
 *.tmp
+/.worktrees/
+/.subactor/leases/
+/.subactor/receipts/
